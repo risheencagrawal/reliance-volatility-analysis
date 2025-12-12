@@ -1,0 +1,4 @@
+Dates: 2020-12-14 to 2025-12-11
+Observations: 1240
+Annualized mu (log returns mean * 252): 0.109027
+Annualized sigma (std * sqrt(252)): 0.226991

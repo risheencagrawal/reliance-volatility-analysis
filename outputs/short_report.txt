@@ -1,0 +1,10 @@
+Short report - Reliance volatility project
+
+Date range: 2020-12-14 to 2025-12-11
+Observations: 1240
+Annualized mu estimate: 0.109027
+Annualized sigma estimate: 0.226991
+Notes:
+- Simulated Random Walk & GBM using estimated mu & sigma from historical log returns.
+- Compare overlay plots to inspect how simulations capture (or fail to capture) real market idiosyncrasies.
+- Rolling volatility plot saved to realized_volatility.png
